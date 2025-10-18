@@ -11,5 +11,11 @@ RSpec.describe 'Usuário vê catálogo de filmes' do
       expect(page).to have_content('Titanic')
       expect(page).to have_content('Jack ficou de fora')
     end
+
+    it 'e não há filmes' do
+      visit root_path
+
+      expect(page).to have_content('Nenhum filme cadastrado.')
+    end
   end
 end
