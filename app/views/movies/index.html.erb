@@ -1,0 +1,8 @@
+<% if @movies.any? %>
+  <% @movies.each do |movie| %>
+    <p><strong><%= movie.title %></strong></p>
+    <p><%= movie.synopsis %></p>
+  <% end %>
+<% else %>
+  <p>Nenhum filme cadastrado.</p>
+<% end %>
