@@ -6,7 +6,6 @@ services:
       - "3000:3000"
     volumes:
       - .:/app
-        - /app/node_modules
     working_dir: /app
     entrypoint: ./entrypoint.sh
     command: "rails s -b 0.0.0.0"
