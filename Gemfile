@@ -41,7 +41,7 @@ gem "thruster", require: false
 # gem "image_processing", "~> 1.2"
 
 gem "devise"
-gem "rspec-rails", "~> 8.0.0"
+gem "rspec-rails", "~> 8.0.2"
 gem "factory_bot_rails"
 
 group :development, :test do
